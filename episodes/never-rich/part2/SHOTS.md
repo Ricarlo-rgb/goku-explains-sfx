@@ -106,3 +106,4 @@ Characters as in part 1: Goku (spiky hair, orange/blue gi), YOU (teal shirt mark
 - Keep the gap at 139.4–141.9 s (the long pause before 'Bulma's saying...') on the laptop: the silence is the joke.
 - Last shot: cut to black exactly on the last word, 263.27 s. Don't add an end card.
 - No sound effects or music: Claude adds them after the render.
+- Two words are bleeped in the final mix (see ../bleeps.json). Captions already show them as f***ing and sh*t: keep that spelling on screen.

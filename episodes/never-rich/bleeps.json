@@ -1,0 +1,5 @@
+{
+  "_about": "Words to bleep for full YouTube monetisation. Times are seconds into each part's voiceover. tools/mix_bleep.sh mutes the voice and plays a 1 kHz tone over each span.",
+  "part1": [{"word": "piss", "start": 99.27, "end": 99.67}],
+  "part2": [{"word": "fucking", "start": 12.87, "end": 13.35}, {"word": "shit", "start": 93.35, "end": 93.74}]
+}
