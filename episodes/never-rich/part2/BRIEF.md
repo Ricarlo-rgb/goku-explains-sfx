@@ -8,7 +8,9 @@ Claude has prepared this folder. Your job (ChatGPT) is the animation and the ren
 |---|---|
 | `voiceover.mp3` | Final voiceover, 4:23.5 (263.5 s), already levelled to -16 LUFS. Don't edit or re-time it. |
 | `phrases.csv` | 90 phrases cut at the voiceover's pauses: start, end, length. Cut shots on these boundaries. |
-| `SHOTS.md` | Shot-by-shot plan (added by Claude once the script text is in). |
+| `SHOTS.md` | Shot-by-shot plan: 94 shots timed to the voiceover. |
+| `captions.srt` | Word-synced captions (193 lines). |
+| `script.txt` | Script with delivery tags. `word_timings.json` has every word's start and end. |
 | `../style_refs/` | 16 stills from part 1. Match these exactly. |
 | `../cues.json` | Part 1's sound plan (for reference only). |
 
