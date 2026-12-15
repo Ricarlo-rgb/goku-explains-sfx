@@ -1,0 +1,391 @@
+{
+ "video": "never-rich-p2b",
+ "duration": 101.6,
+ "seed": "never-rich-p2b",
+ "cues": [
+  {
+   "t": 0.3,
+   "id": "f0602b6d",
+   "gain_db": -1.7,
+   "vary": 0.7,
+   "_note": "TODAY smiley"
+  },
+  {
+   "t": 2.5,
+   "id": "c0ca1992",
+   "gain_db": -7.7,
+   "vary": 0.7,
+   "_note": "board flips to 10 YEARS"
+  },
+  {
+   "t": 3.4,
+   "id": "5a819192",
+   "gain_db": -19.1,
+   "vary": 0.7,
+   "_note": "dust puff off piggy bank"
+  },
+  {
+   "t": 5.45,
+   "id": "f20f2344",
+   "gain_db": 2.1,
+   "vary": 0.7,
+   "_note": "whoosh to bored Goku"
+  },
+  {
+   "t": 6.5,
+   "id": "a09d187f",
+   "gain_db": -19.8,
+   "vary": 0.7,
+   "_note": "shadowy companies: dark piano",
+   "max_len": 1.6
+  },
+  {
+   "t": 8.1,
+   "id": "a3053593",
+   "gain_db": 2.8,
+   "vary": 0.7,
+   "_note": "LIMITED TIME countdown",
+   "max_len": 1.9
+  },
+  {
+   "t": 9.6,
+   "id": "411134bb",
+   "gain_db": 3.9,
+   "vary": 0.7,
+   "_note": "one-click ORDERED"
+  },
+  {
+   "t": 9.8,
+   "id": "a1f1da0d",
+   "gain_db": -8.5,
+   "vary": 0.7,
+   "_note": "order confirmed"
+  },
+  {
+   "t": 11.2,
+   "id": "09c04719",
+   "gain_db": -13.6,
+   "vary": 0.7,
+   "_note": "same-day van screeches up",
+   "max_len": 1.6
+  },
+  {
+   "t": 12.4,
+   "id": "e3c2d917",
+   "gain_db": -15.6,
+   "vary": 0.7,
+   "_note": "DELIVERED doorbell",
+   "max_len": 1.2
+  },
+  {
+   "t": 12.8,
+   "id": "cffb0694",
+   "gain_db": -2.5,
+   "vary": 0.7,
+   "_note": "sandwich pops up"
+  },
+  {
+   "t": 13.9,
+   "id": "7c8fcf07",
+   "gain_db": -11.0,
+   "vary": 0.7,
+   "_note": "$3.75 x 4 prints"
+  },
+  {
+   "t": 16.2,
+   "id": "1dfefe98",
+   "gain_db": -15.1,
+   "vary": 0.7,
+   "_note": "slow serious push-in",
+   "max_len": 5.0
+  },
+  {
+   "t": 16.25,
+   "id": "824b0f02",
+   "gain_db": 6.1,
+   "vary": 0.7,
+   "_note": "PAYMENT 3 of 4 receipt"
+  },
+  {
+   "t": 21.7,
+   "id": "c46f36bf",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "sits on sofa",
+   "max_len": 1.5
+  },
+  {
+   "t": 24.6,
+   "id": "09089e3c",
+   "gain_db": 7.2,
+   "vary": 0.7,
+   "_note": "grabs the plate"
+  },
+  {
+   "t": 26.9,
+   "id": "ac924195",
+   "gain_db": -10.7,
+   "vary": 0.7,
+   "_note": "fire eyes: 'fighting'",
+   "max_len": 1.2
+  },
+  {
+   "t": 27.1,
+   "id": "069e05bf",
+   "gain_db": 0.7,
+   "vary": 0.7,
+   "_note": "fists clench"
+  },
+  {
+   "t": 29.35,
+   "id": "2d757b50",
+   "gain_db": -9.3,
+   "vary": 0.7,
+   "_note": "whiteboard click",
+   "max_len": 0.4
+  },
+  {
+   "t": 30.0,
+   "id": "353de8ed",
+   "gain_db": -10.8,
+   "vary": 0.7,
+   "_note": "pizza tick"
+  },
+  {
+   "t": 31.5,
+   "id": "83f2464a",
+   "gain_db": 4.5,
+   "vary": 0.7,
+   "_note": "cash flies out of wallet"
+  },
+  {
+   "t": 36.95,
+   "id": "46907567",
+   "gain_db": -5.5,
+   "vary": 0.7,
+   "_note": "tick: saving money"
+  },
+  {
+   "t": 37.95,
+   "id": "a19d35ff",
+   "gain_db": 2.5,
+   "vary": 0.7,
+   "_note": "tick: controlling spending"
+  },
+  {
+   "t": 40.0,
+   "id": "71fdc458",
+   "gain_db": -17.1,
+   "vary": 0.7,
+   "_note": "tick: no more flexing"
+  },
+  {
+   "t": 41.85,
+   "id": "5835753d",
+   "gain_db": -9.1,
+   "vary": 0.7,
+   "_note": "'one problem' ting"
+  },
+  {
+   "t": 44.6,
+   "id": "ef8282fa",
+   "gain_db": -14.5,
+   "vary": 0.7,
+   "_note": "STOP sign buzzer",
+   "max_len": 0.9
+  },
+  {
+   "t": 46.95,
+   "id": "42e56ad5",
+   "gain_db": -0.5,
+   "vary": 0.7,
+   "_note": "'Exactly.' point"
+  },
+  {
+   "t": 49.6,
+   "id": "4f4d2fe0",
+   "gain_db": -6.3,
+   "vary": 0.7,
+   "_note": "money tap turned off"
+  },
+  {
+   "t": 50.5,
+   "id": "359e1722",
+   "gain_db": -5.1,
+   "vary": 0.7,
+   "_note": "last drip"
+  },
+  {
+   "t": 52.3,
+   "id": "6f0d6f8f",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "24 HOURS clock ticking",
+   "max_len": 3.1
+  },
+  {
+   "t": 55.5,
+   "id": "c04b9eb3",
+   "gain_db": 4.9,
+   "vary": 0.7,
+   "_note": "Time Chamber air",
+   "max_len": 5.3
+  },
+  {
+   "t": 57.9,
+   "id": "7122e3f9",
+   "gain_db": -4.2,
+   "vary": 0.7,
+   "_note": "1 DAY = 1 YEAR sparkle"
+  },
+  {
+   "t": 60.85,
+   "id": "ee43d11b",
+   "gain_db": 2.2,
+   "vary": 0.7,
+   "_note": "lightbulb idea ding"
+  },
+  {
+   "t": 62.2,
+   "id": "24f1ae10",
+   "gain_db": -13.5,
+   "vary": 0.7,
+   "_note": "laptop typing",
+   "max_len": 1.0
+  },
+  {
+   "t": 66.3,
+   "id": "eeca9c2f",
+   "gain_db": -14.9,
+   "vary": 0.7,
+   "_note": "NO SIGNAL power-down",
+   "max_len": 1.8
+  },
+  {
+   "t": 66.9,
+   "id": "117841b8",
+   "gain_db": -14.8,
+   "vary": 0.7,
+   "_note": "Bulma message buzz"
+  },
+  {
+   "t": 69.0,
+   "id": "84f5e1f0",
+   "gain_db": -2.8,
+   "vary": 0.7,
+   "_note": "'Anyway.' wave"
+  },
+  {
+   "t": 70.3,
+   "id": "5584179d",
+   "gain_db": -17.3,
+   "vary": 0.7,
+   "_note": "$ appears on board"
+  },
+  {
+   "t": 71.0,
+   "id": "10f5974d",
+   "gain_db": -7.5,
+   "vary": 0.7,
+   "_note": "BUY ASSETS appears"
+  },
+  {
+   "t": 74.0,
+   "id": "f1cdfd32",
+   "gain_db": -8.0,
+   "vary": 0.7,
+   "_note": "$$ appears",
+   "max_len": 1.0
+  },
+  {
+   "t": 75.0,
+   "id": "b67db331",
+   "gain_db": -8.2,
+   "vary": 0.7,
+   "_note": "BUY MORE ASSETS loop"
+  },
+  {
+   "t": 76.0,
+   "id": "4dd5a44e",
+   "gain_db": -19.0,
+   "vary": 0.7,
+   "_note": "BUSINESS: shop bell",
+   "max_len": 1.0
+  },
+  {
+   "t": 77.0,
+   "id": "c7ffc4b6",
+   "gain_db": -14.4,
+   "vary": 0.7,
+   "_note": "INVESTMENTS: chart up"
+  },
+  {
+   "t": 78.0,
+   "id": "d69a26d8",
+   "gain_db": -14.0,
+   "vary": 0.7,
+   "_note": "PROPERTY: house door"
+  },
+  {
+   "t": 79.7,
+   "id": "a7799df7",
+   "gain_db": -9.9,
+   "vary": 0.7,
+   "_note": "RISK! sign slams on",
+   "max_len": 1.2
+  },
+  {
+   "t": 83.6,
+   "id": "985232bf",
+   "gain_db": -8.3,
+   "vary": 0.7,
+   "_note": "office ambience",
+   "max_len": 6.0
+  },
+  {
+   "t": 86.4,
+   "id": "3325fb5d",
+   "gain_db": -8.2,
+   "vary": 0.7,
+   "_note": "time card punch: CLOCKED OUT"
+  },
+  {
+   "t": 87.0,
+   "id": "ecf2bb43",
+   "gain_db": -10.9,
+   "vary": 0.7,
+   "_note": "money keeps flowing",
+   "max_len": 2.0
+  },
+  {
+   "t": 89.6,
+   "id": "e77af6f7",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "quiet living room",
+   "max_len": 4.0
+  },
+  {
+   "t": 94.6,
+   "id": "6221c376",
+   "gain_db": -13.9,
+   "vary": 0.7,
+   "_note": "price tags shoot up"
+  },
+  {
+   "t": 98.8,
+   "id": "9235af60",
+   "gain_db": -10.7,
+   "vary": 0.7,
+   "_note": "RENT up: till"
+  },
+  {
+   "t": 99.9,
+   "id": "7b992edc",
+   "gain_db": 0.2,
+   "vary": 0.7,
+   "_note": "GROCERIES up: receipt",
+   "max_len": 1.4
+  }
+ ]
+}
