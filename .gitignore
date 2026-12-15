@@ -1,0 +1,9 @@
+# Licensed packs (Sonniss, BOOM, A Sound Effect...) must never be uploaded:
+# their licences forbid sharing raw files. Only CC0 and our own recordings are committed.
+library/*
+!library/.keep
+!library/freesound_cc0/
+!library/original_recordings/
+renders/
+usage.csv
+__pycache__/
