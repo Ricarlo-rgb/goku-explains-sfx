@@ -1,0 +1,440 @@
+{
+ "video": "never-rich-p2a",
+ "duration": 75.3,
+ "seed": "never-rich-p2a",
+ "cues": [
+  {
+   "t": 0.1,
+   "id": "dd541fcd",
+   "gain_db": -16.1,
+   "vary": 0.7,
+   "_note": "Goku leans in"
+  },
+  {
+   "t": 1.45,
+   "id": "2324a0d8",
+   "gain_db": 1.9,
+   "vary": 0.7,
+   "_note": "empty Earth: wind and leaves",
+   "max_len": 3.9
+  },
+  {
+   "t": 3.3,
+   "id": "e3604708",
+   "gain_db": -14.3,
+   "vary": 0.7,
+   "_note": "sports car arrives",
+   "max_len": 1.8
+  },
+  {
+   "t": 3.45,
+   "id": "66acdb11",
+   "gain_db": -13.4,
+   "vary": 0.7,
+   "_note": "tyres squeal as it stops",
+   "max_len": 1.0
+  },
+  {
+   "t": 5.55,
+   "id": "bddef0ba",
+   "gain_db": -8.7,
+   "vary": 0.7,
+   "_note": "swoosh to clothes shop"
+  },
+  {
+   "t": 6.15,
+   "id": "a8bab405",
+   "gain_db": -12.9,
+   "vary": 0.7,
+   "_note": "$800 tag: cha-ching"
+  },
+  {
+   "t": 8.65,
+   "id": "fae15d21",
+   "gain_db": -1.6,
+   "vary": 0.7,
+   "_note": "watch ticking",
+   "max_len": 2.4
+  },
+  {
+   "t": 9.0,
+   "id": "585d2860",
+   "gain_db": -16.3,
+   "vary": 0.7,
+   "_note": "watch sparkle"
+  },
+  {
+   "t": 11.15,
+   "id": "02a02b59",
+   "gain_db": -11.0,
+   "vary": 0.7,
+   "_note": "whoosh to deadpan close-up",
+   "max_len": 0.8
+  },
+  {
+   "t": 12.6,
+   "id": "905dd84b",
+   "gain_db": 2.2,
+   "vary": 0.7,
+   "_note": "park birdsong",
+   "max_len": 2.3
+  },
+  {
+   "t": 14.85,
+   "id": "46417489",
+   "gain_db": -5.9,
+   "vary": 0.7,
+   "_note": "whiteboard: pen click"
+  },
+  {
+   "t": 15.0,
+   "id": "01fe998d",
+   "gain_db": -7.5,
+   "vary": 0.7,
+   "_note": "WANT TO BE RICH written",
+   "max_len": 1.2
+  },
+  {
+   "t": 17.95,
+   "id": "3c7901a7",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "WANT TO LOOK RICH written"
+  },
+  {
+   "t": 20.25,
+   "id": "ac6d0698",
+   "gain_db": -7.0,
+   "vary": 0.7,
+   "_note": "\u2260 slams onto board"
+  },
+  {
+   "t": 21.85,
+   "id": "fde9cac5",
+   "gain_db": -16.7,
+   "vary": 0.7,
+   "_note": "whoosh to car dealer",
+   "max_len": 0.9
+  },
+  {
+   "t": 22.3,
+   "id": "49974dff",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "pen click: signing finance"
+  },
+  {
+   "t": 22.95,
+   "id": "1724fae8",
+   "gain_db": -5.5,
+   "vary": 0.7,
+   "_note": "FINANCED 84 MONTHS tag",
+   "max_len": 0.9
+  },
+  {
+   "t": 24.05,
+   "id": "91eddf27",
+   "gain_db": -2.3,
+   "vary": 0.7,
+   "_note": "designer bags rustle",
+   "max_len": 1.0
+  },
+  {
+   "t": 24.35,
+   "id": "3e3f0b72",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "sunglasses sparkle"
+  },
+  {
+   "t": 26.0,
+   "id": "b1ff0eca",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "restaurant ambience",
+   "max_len": 2.7
+  },
+  {
+   "t": 27.15,
+   "id": "bcad98dd",
+   "gain_db": -3.1,
+   "vary": 0.7,
+   "_note": "phone camera flash",
+   "max_len": 0.7
+  },
+  {
+   "t": 28.7,
+   "id": "457538f6",
+   "gain_db": -10.9,
+   "vary": 0.7,
+   "_note": "dark kitchen: flickering bulb hum",
+   "max_len": 3.3
+  },
+  {
+   "t": 30.05,
+   "id": "0bdb701d",
+   "gain_db": -2.0,
+   "vary": 0.7,
+   "_note": "noodle slurp",
+   "max_len": 1.3
+  },
+  {
+   "t": 32.05,
+   "id": "0c31de36",
+   "gain_db": 2.9,
+   "vary": 0.7,
+   "_note": "hearts float up",
+   "max_len": 2.5
+  },
+  {
+   "t": 34.6,
+   "id": "aaa0b343",
+   "gain_db": -2.7,
+   "vary": 0.7,
+   "_note": "excited bounce",
+   "max_len": 0.9
+  },
+  {
+   "t": 35.7,
+   "id": "11c42072",
+   "gain_db": -12.6,
+   "vary": 0.7,
+   "_note": "egg cracks into noodles",
+   "max_len": 0.9
+  },
+  {
+   "t": 36.85,
+   "id": "96ab5412",
+   "gain_db": 0.9,
+   "vary": 0,
+   "_note": "scratch: 'Sorry.'"
+  },
+  {
+   "t": 37.65,
+   "id": "e1faccd6",
+   "gain_db": -13.7,
+   "vary": 0.7,
+   "_note": "swoosh to credit card board",
+   "max_len": 0.8
+  },
+  {
+   "t": 38.6,
+   "id": "25fed191",
+   "gain_db": -6.0,
+   "vary": 0.7,
+   "_note": "credit card shuffle"
+  },
+  {
+   "t": 40.5,
+   "id": "53af515f",
+   "gain_db": 3.0,
+   "vary": 0.7,
+   "_note": "room of people on phones",
+   "max_len": 3.4
+  },
+  {
+   "t": 41.8,
+   "id": "991af648",
+   "gain_db": 8,
+   "vary": 0,
+   "_note": "cricket: nobody cares",
+   "max_len": 2.0
+  },
+  {
+   "t": 44.6,
+   "id": "af89a51f",
+   "gain_db": 0.8,
+   "vary": 0.7,
+   "_note": "car keys handed over",
+   "max_len": 1.2
+  },
+  {
+   "t": 46.2,
+   "id": "3d0f2abf",
+   "gain_db": -5.0,
+   "vary": 0.7,
+   "_note": "girl's phone notification"
+  },
+  {
+   "t": 46.9,
+   "id": "eb3fdf2b",
+   "gain_db": -1.1,
+   "vary": 0.7,
+   "_note": "heart pops"
+  },
+  {
+   "t": 48.2,
+   "id": "8a62def7",
+   "gain_db": -2.3,
+   "vary": 0.7,
+   "_note": "hatchback drives in",
+   "max_len": 1.8
+  },
+  {
+   "t": 48.7,
+   "id": "f963d5a1",
+   "gain_db": -1.1,
+   "vary": 0.7,
+   "_note": "hatchback honk"
+  },
+  {
+   "t": 48.95,
+   "id": "33604c42",
+   "gain_db": -6.4,
+   "vary": 0.7,
+   "_note": "YOU's jaw drops: slide whistle"
+  },
+  {
+   "t": 50.25,
+   "id": "3f3d9607",
+   "gain_db": -7.0,
+   "vary": 0.7,
+   "_note": "Vegeta's money bags",
+   "max_len": 1.2
+  },
+  {
+   "t": 51.0,
+   "id": "3e508254",
+   "gain_db": -17.2,
+   "vary": 0.7,
+   "_note": "portrait sparkle"
+  },
+  {
+   "t": 53.0,
+   "id": "b1357e40",
+   "gain_db": -5.5,
+   "vary": 0.7,
+   "_note": "WHAT?! punch-in"
+  },
+  {
+   "t": 53.02,
+   "id": "0c0496be",
+   "gain_db": -18.1,
+   "vary": 0.7,
+   "_note": "rage whoosh layer",
+   "max_len": 0.9
+  },
+  {
+   "t": 54.88,
+   "id": "da979c07",
+   "gain_db": 4.5,
+   "vary": 0.7,
+   "_note": "lights dim: switch"
+  },
+  {
+   "t": 54.95,
+   "id": "b65494d6",
+   "gain_db": -2.1,
+   "vary": 0.7,
+   "_note": "conspiratorial tension",
+   "max_len": 2.6
+  },
+  {
+   "t": 57.6,
+   "id": "90d88a8d",
+   "gain_db": -9.6,
+   "vary": 0.7,
+   "_note": "banking app buzz"
+  },
+  {
+   "t": 59.3,
+   "id": "54732ccb",
+   "gain_db": -4.2,
+   "vary": 0.7,
+   "_note": "$100.00 glows"
+  },
+  {
+   "t": 61.55,
+   "id": "512c5210",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "$100 note floats to jar"
+  },
+  {
+   "t": 63.65,
+   "id": "457800e2",
+   "gain_db": -10.6,
+   "vary": 0,
+   "_note": "'Or...': note stops (scratch)"
+  },
+  {
+   "t": 64.75,
+   "id": "3c235644",
+   "gain_db": -11.0,
+   "vary": 0.7,
+   "_note": "pizza 1 lands"
+  },
+  {
+   "t": 65.2,
+   "id": "0d9676ea",
+   "gain_db": -16.9,
+   "vary": 0.7,
+   "_note": "pizza 2 bounces in"
+  },
+  {
+   "t": 66.0,
+   "id": "d0ab22ac",
+   "gain_db": -10.5,
+   "vary": 0.7,
+   "_note": "chicken wings splat"
+  },
+  {
+   "t": 67.0,
+   "id": "15ab136e",
+   "gain_db": -2.2,
+   "vary": 0.7,
+   "_note": "garlic bread pops"
+  },
+  {
+   "t": 67.7,
+   "id": "c9cea06d",
+   "gain_db": -7.9,
+   "vary": 0.7,
+   "_note": "burgers boing in"
+  },
+  {
+   "t": 68.4,
+   "id": "b125da18",
+   "gain_db": 6.3,
+   "vary": 0.7,
+   "_note": "drooling squelch"
+  },
+  {
+   "t": 69.0,
+   "id": "254ee6e6",
+   "gain_db": 3.8,
+   "vary": 0.7,
+   "_note": "milkshake bubbles"
+  },
+  {
+   "t": 70.85,
+   "id": "47337740",
+   "gain_db": -9.5,
+   "vary": 0.7,
+   "_note": "? pops: confused"
+  },
+  {
+   "t": 72.1,
+   "id": "1d53a758",
+   "gain_db": -11.5,
+   "vary": 0.7,
+   "_note": "'Oh, yeah.' snaps back"
+  },
+  {
+   "t": 73.55,
+   "id": "0ef0d011",
+   "gain_db": -3.4,
+   "vary": 0.7,
+   "_note": "brain presses BUY NOW",
+   "max_len": 1.0
+  },
+  {
+   "t": 74.4,
+   "id": "d8be2216",
+   "gain_db": -5.5,
+   "vary": 0.7,
+   "_note": "click",
+   "max_len": 0.6
+  }
+ ]
+}
