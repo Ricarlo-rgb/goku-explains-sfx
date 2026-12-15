@@ -1,0 +1,644 @@
+{
+ "video": "never-rich",
+ "duration": 100.47,
+ "seed": "never-rich",
+ "cues": [
+  {
+   "t": 0.0,
+   "id": "d0393ad3",
+   "gain_db": -7.6,
+   "vary": 0.7,
+   "_note": "RICH/NEVER title slams in: sub kick"
+  },
+  {
+   "t": 0.02,
+   "id": "32b35b1b",
+   "gain_db": -15.5,
+   "vary": 0,
+   "_note": "hook braam under the title",
+   "max_len": 2.3
+  },
+  {
+   "t": 2.35,
+   "id": "d157c159",
+   "gain_db": -4.0,
+   "vary": 0.7,
+   "_note": "camera zoom into Goku close-up",
+   "max_len": 1.0
+  },
+  {
+   "t": 2.97,
+   "id": "c4d95a99",
+   "gain_db": -1.3,
+   "vary": 0.7,
+   "_note": "Goku points at viewer: fabric snap"
+  },
+  {
+   "t": 3.0,
+   "id": "493dd977",
+   "gain_db": -7.3,
+   "vary": 0.7,
+   "_note": "pointing: leather stretch layer",
+   "max_len": 0.8
+  },
+  {
+   "t": 3.02,
+   "id": "e7b3bba8",
+   "gain_db": -9.6,
+   "vary": 0.7,
+   "_note": "pointing: air swish layer"
+  },
+  {
+   "t": 3.9,
+   "id": "b399a64c",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "soft swoosh into CEO room",
+   "max_len": 1.0
+  },
+  {
+   "t": 4.0,
+   "id": "8f09e786",
+   "gain_db": 1.3,
+   "vary": 0.7,
+   "_note": "CEO typing on laptop (bed)",
+   "max_len": 3.2
+  },
+  {
+   "t": 5.3,
+   "id": "0738a1cb",
+   "gain_db": -4.1,
+   "vary": 0.7,
+   "_note": "2026 calendar pops in"
+  },
+  {
+   "t": 7.15,
+   "id": "571404a1",
+   "gain_db": -6.0,
+   "vary": 0.7,
+   "_note": "whoosh to laughing Goku"
+  },
+  {
+   "t": 8.55,
+   "id": "13064755",
+   "gain_db": 5.3,
+   "vary": 0.7,
+   "_note": "calendar 2020 flips in",
+   "max_len": 0.9
+  },
+  {
+   "t": 9.45,
+   "id": "d6383387",
+   "gain_db": 0.8,
+   "vary": 0.7,
+   "_note": "calendar flip 2022"
+  },
+  {
+   "t": 9.95,
+   "id": "38399a38",
+   "gain_db": 6.1,
+   "vary": 0.7,
+   "_note": "calendar flip 2024"
+  },
+  {
+   "t": 10.45,
+   "id": "f861a43c",
+   "gain_db": 4.8,
+   "vary": 0.7,
+   "_note": "calendar flip 2026"
+  },
+  {
+   "t": 10.55,
+   "id": "c955d077",
+   "gain_db": 1.7,
+   "vary": 0.7,
+   "_note": "STILL PENDING stamp"
+  },
+  {
+   "t": 11.5,
+   "id": "05531ac7",
+   "gain_db": -12.7,
+   "vary": 0.7,
+   "_note": "YOU pops in: 'Oh, but Goku!'",
+   "max_len": 0.9
+  },
+  {
+   "t": 15.8,
+   "id": "814e7f15",
+   "gain_db": -12.6,
+   "vary": 0,
+   "_note": "Krillin grave: wind only",
+   "max_len": 1.9
+  },
+  {
+   "t": 16.45,
+   "id": "1e3467b7",
+   "gain_db": -10.2,
+   "vary": 0.7,
+   "_note": "Krillin grave: crow caw",
+   "pan": 0.6
+  },
+  {
+   "t": 18.95,
+   "id": "2b8070b7",
+   "gain_db": -11.2,
+   "vary": 0.7,
+   "_note": "whoosh to THE BET board"
+  },
+  {
+   "t": 19.7,
+   "id": "9294777e",
+   "gain_db": -1.9,
+   "vary": 0.7,
+   "_note": "bill appears on board"
+  },
+  {
+   "t": 20.4,
+   "id": "94da8e67",
+   "gain_db": -11.3,
+   "vary": 0.7,
+   "_note": "x2 bill appears"
+  },
+  {
+   "t": 22.5,
+   "id": "cbc64daa",
+   "gain_db": -1.7,
+   "vary": 0.7,
+   "_note": "whoosh to broke YOU"
+  },
+  {
+   "t": 22.9,
+   "id": "4e6767fe",
+   "gain_db": 1.0,
+   "vary": 0.7,
+   "_note": "$0 $0 signs: fail blip"
+  },
+  {
+   "t": 24.85,
+   "id": "0e812736",
+   "gain_db": -0.1,
+   "vary": 0.7,
+   "_note": "zoom: 'And the worst part?'",
+   "max_len": 1.0
+  },
+  {
+   "t": 26.6,
+   "id": "6be34dbb",
+   "gain_db": 4.2,
+   "vary": 0.7,
+   "_note": "bills fly away: wings flapping",
+   "max_len": 2.0
+  },
+  {
+   "t": 28.8,
+   "id": "50a0c84d",
+   "gain_db": 8,
+   "vary": 0,
+   "_note": "? pops: crickets",
+   "max_len": 1.3
+  },
+  {
+   "t": 29.9,
+   "id": "76345abf",
+   "gain_db": -3.3,
+   "vary": 0.7,
+   "_note": "whoosh to THE TEST"
+  },
+  {
+   "t": 30.4,
+   "id": "4b47a37a",
+   "gain_db": -14.1,
+   "vary": 0.7,
+   "_note": "idea ding: 'A smaller raise'",
+   "max_len": 1.5
+  },
+  {
+   "t": 32.8,
+   "id": "dfc9b131",
+   "gain_db": -4.5,
+   "vary": 0.7,
+   "_note": "Congratulations! fanfare"
+  },
+  {
+   "t": 32.85,
+   "id": "fdcad6a5",
+   "gain_db": -10.8,
+   "vary": 0.7,
+   "_note": "champagne cork pop"
+  },
+  {
+   "t": 32.9,
+   "id": "0bee2d2a",
+   "gain_db": -11.5,
+   "vary": 0.7,
+   "_note": "small crowd cheer",
+   "max_len": 2.8
+  },
+  {
+   "t": 33.95,
+   "id": "7d81f185",
+   "gain_db": -6.0,
+   "vary": 0.7,
+   "_note": "PROMOTED stamp"
+  },
+  {
+   "t": 35.65,
+   "id": "b45aa82a",
+   "gain_db": -5.0,
+   "vary": 0.7,
+   "_note": "whoosh to MONTHLY PAY"
+  },
+  {
+   "t": 36.9,
+   "id": "7fed00e9",
+   "gain_db": -8.0,
+   "vary": 0.7,
+   "_note": "$2,000 lands: correct ding"
+  },
+  {
+   "t": 38.4,
+   "id": "4d123df4",
+   "gain_db": -6.3,
+   "vary": 0.7,
+   "_note": "-$1,900 appears: negative beeps"
+  },
+  {
+   "t": 39.8,
+   "id": "f125508f",
+   "gain_db": -7.5,
+   "vary": 0.7,
+   "_note": "whoosh to food & bills"
+  },
+  {
+   "t": 40.0,
+   "id": "d45fa381",
+   "gain_db": -3.9,
+   "vary": 0.7,
+   "_note": "house pops in"
+  },
+  {
+   "t": 40.35,
+   "id": "fdcdb286",
+   "gain_db": 3.3,
+   "vary": 0.7,
+   "_note": "ramen pops in"
+  },
+  {
+   "t": 40.7,
+   "id": "46639c43",
+   "gain_db": 2.4,
+   "vary": 0.7,
+   "_note": "DUE paper drops"
+  },
+  {
+   "t": 41.4,
+   "id": "36141467",
+   "gain_db": -16.5,
+   "vary": 0.7,
+   "_note": "rubber duck squeak"
+  },
+  {
+   "t": 41.95,
+   "id": "654ffed5",
+   "gain_db": -16.4,
+   "vary": 0.7,
+   "_note": "$89?! price tag: scanner beep"
+  },
+  {
+   "t": 43.4,
+   "id": "59057f1c",
+   "gain_db": -2.8,
+   "vary": 0.7,
+   "_note": "LEFT $100: wah-wah horn",
+   "max_len": 2.2
+  },
+  {
+   "t": 45.45,
+   "id": "59f2818a",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "'Hey, it's something!' sparkle"
+  },
+  {
+   "t": 46.9,
+   "id": "a54a26bb",
+   "gain_db": -4.7,
+   "vary": 0.7,
+   "_note": "boss calls you in: door knock"
+  },
+  {
+   "t": 47.0,
+   "id": "591f4378",
+   "gain_db": -1.9,
+   "vary": 0.7,
+   "_note": "office ambience (bed)",
+   "max_len": 5.0
+  },
+  {
+   "t": 48.0,
+   "id": "e3bbd420",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "envelope slides across desk"
+  },
+  {
+   "t": 50.3,
+   "id": "2a1c2d2e",
+   "gain_db": -6.3,
+   "vary": 0.7,
+   "_note": "+$1,000 reveal: cha-ching",
+   "max_len": 2.0
+  },
+  {
+   "t": 51.9,
+   "id": "642ad8be",
+   "gain_db": -13.1,
+   "vary": 0.7,
+   "_note": "whoosh to $12,000"
+  },
+  {
+   "t": 52.05,
+   "id": "27506c54",
+   "gain_db": -5.2,
+   "vary": 0.7,
+   "_note": "+$12,000 A YEAR: jackpot",
+   "max_len": 2.6
+  },
+  {
+   "t": 52.3,
+   "id": "9a049353",
+   "gain_db": -12.0,
+   "vary": 0.7,
+   "_note": "coin shower layer"
+  },
+  {
+   "t": 54.75,
+   "id": "150b4f24",
+   "gain_db": -19.7,
+   "vary": 0.7,
+   "_note": "whoosh to savings jar"
+  },
+  {
+   "t": 55.8,
+   "id": "99a37b81",
+   "gain_db": -9.1,
+   "vary": 0.7,
+   "_note": "coin drops in jar"
+  },
+  {
+   "t": 56.55,
+   "id": "20f611c7",
+   "gain_db": -9.0,
+   "vary": 0.7,
+   "_note": "coin drops in jar"
+  },
+  {
+   "t": 57.35,
+   "id": "6e28b77a",
+   "gain_db": -2.3,
+   "vary": 0.7,
+   "_note": "coin drops in jar"
+  },
+  {
+   "t": 58.95,
+   "id": "c058c6eb",
+   "gain_db": -16.1,
+   "vary": 0,
+   "_note": "record scratch: 'Why am I looking at a BMW?'"
+  },
+  {
+   "t": 59.35,
+   "id": "163f9e99",
+   "gain_db": -19.5,
+   "vary": 0.5,
+   "_note": "BMW engine rev",
+   "max_len": 2.6
+  },
+  {
+   "t": 62.1,
+   "id": "75fdee64",
+   "gain_db": -14.0,
+   "vary": 0.7,
+   "_note": "Goku loses temper: smash",
+   "max_len": 1.2
+  },
+  {
+   "t": 62.15,
+   "id": "73f9c5b1",
+   "gain_db": -13.0,
+   "vary": 0.7,
+   "_note": "rage rumble layer",
+   "max_len": 2.2
+  },
+  {
+   "t": 63.35,
+   "id": "0b6ad89d",
+   "gain_db": -11.4,
+   "vary": 0.7,
+   "_note": "whoosh: second angle"
+  },
+  {
+   "t": 64.85,
+   "id": "b81c93b2",
+   "gain_db": 2.0,
+   "vary": 0.7,
+   "_note": "CAR -$500 tag stamps on"
+  },
+  {
+   "t": 65.4,
+   "id": "4ab699d0",
+   "gain_db": -19.8,
+   "vary": 0.7,
+   "_note": "car horn beep",
+   "pan": -0.4
+  },
+  {
+   "t": 66.55,
+   "id": "4c5eb287",
+   "gain_db": 0.4,
+   "vary": 0.7,
+   "_note": "RENT -$300 tag stamps on"
+  },
+  {
+   "t": 66.9,
+   "id": "12f11256",
+   "gain_db": -15.3,
+   "vary": 0.7,
+   "_note": "money flutters away",
+   "max_len": 1.4
+  },
+  {
+   "t": 68.55,
+   "id": "1ab8031a",
+   "gain_db": -10.5,
+   "vary": 0.7,
+   "_note": "EXTRAS -$200: till purchase",
+   "max_len": 1.8
+  },
+  {
+   "t": 70.7,
+   "id": "5957ad8b",
+   "gain_db": -15.3,
+   "vary": 0.7,
+   "_note": "whoosh to BEFORE/AFTER"
+  },
+  {
+   "t": 72.35,
+   "id": "b26eee91",
+   "gain_db": -17.0,
+   "vary": 0.7,
+   "_note": "$100 $100: wrong-answer buzz"
+  },
+  {
+   "t": 74.53,
+   "id": "e306ce3c",
+   "gain_db": -19.4,
+   "vary": 0,
+   "_note": "'Again.' dead-pan sub hit",
+   "max_len": 0.8
+  },
+  {
+   "t": 76.25,
+   "id": "78f2bb96",
+   "gain_db": -11.2,
+   "vary": 0.7,
+   "_note": "whoosh to laughing Goku"
+  },
+  {
+   "t": 78.9,
+   "id": "57bfd118",
+   "gain_db": -4.2,
+   "vary": 0.7,
+   "_note": "rimshot after the promotion joke"
+  },
+  {
+   "t": 79.4,
+   "id": "ec01c77b",
+   "gain_db": -0.1,
+   "vary": 0.7,
+   "_note": "STILL $100 sign: bonk"
+  },
+  {
+   "t": 82.25,
+   "id": "f06147ab",
+   "gain_db": -9.0,
+   "vary": 0.7,
+   "_note": "swish to LIFESTYLE board",
+   "max_len": 1.0
+  },
+  {
+   "t": 82.7,
+   "id": "a48cb25c",
+   "gain_db": -0.9,
+   "vary": 0.7,
+   "_note": "marker strokes: LIFESTYLE",
+   "max_len": 1.1
+  },
+  {
+   "t": 84.65,
+   "id": "aba0e27f",
+   "gain_db": -11.5,
+   "vary": 0.7,
+   "_note": "swipe to income/spending bars"
+  },
+  {
+   "t": 85.6,
+   "id": "482930d8",
+   "gain_db": -13.7,
+   "vary": 0.7,
+   "_note": "income bar starts climbing"
+  },
+  {
+   "t": 85.7,
+   "id": "23032a23",
+   "gain_db": -10.2,
+   "vary": 0.7,
+   "_note": "banknote counter while income grows",
+   "max_len": 2.0
+  },
+  {
+   "t": 87.6,
+   "id": "a6d27b29",
+   "gain_db": -12.4,
+   "vary": 0.7,
+   "_note": "spending catches up: adding machine",
+   "max_len": 1.8
+  },
+  {
+   "t": 90.15,
+   "id": "7f4a122f",
+   "gain_db": -3.2,
+   "vary": 0.7,
+   "_note": "training: weights drop"
+  },
+  {
+   "t": 90.2,
+   "id": "a768b284",
+   "gain_db": -3.3,
+   "vary": 0.7,
+   "_note": "gym ambience (bed)",
+   "max_len": 4.0
+  },
+  {
+   "t": 90.6,
+   "id": "db642c38",
+   "gain_db": -6.3,
+   "vary": 0.7,
+   "_note": "training grunt"
+  },
+  {
+   "t": 90.8,
+   "id": "083ebd3f",
+   "gain_db": -4.9,
+   "vary": 0,
+   "_note": "day counter ticking",
+   "max_len": 2.6
+  },
+  {
+   "t": 91.9,
+   "id": "c43db47d",
+   "gain_db": -2.9,
+   "vary": 0.7,
+   "_note": "lifting again: weights",
+   "max_len": 1.4
+  },
+  {
+   "t": 94.1,
+   "id": "6d258c2c",
+   "gain_db": -9.2,
+   "vary": 0,
+   "_note": "villain appears: brass braam",
+   "max_len": 2.4
+  },
+  {
+   "t": 96.45,
+   "id": "1407ae5f",
+   "gain_db": -17.3,
+   "vary": 0.7,
+   "_note": "1,000x stronger: sub drop",
+   "max_len": 1.4
+  },
+  {
+   "t": 96.5,
+   "id": "296cd4a5",
+   "gain_db": -15.6,
+   "vary": 0.7,
+   "_note": "1,000x: blast layer",
+   "max_len": 1.0
+  },
+  {
+   "t": 97.75,
+   "id": "a35f8907",
+   "gain_db": 8,
+   "vary": 0.7,
+   "_note": "sweating Goku: nervous gulp"
+  },
+  {
+   "t": 99.95,
+   "id": "1754d9f5",
+   "gain_db": -1.1,
+   "vary": 0.7,
+   "_note": "anger vein pops"
+  }
+ ]
+}
