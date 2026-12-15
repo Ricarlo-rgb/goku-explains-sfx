@@ -1,7 +1,7 @@
 # Never Rich, part 2: shot list
 
 Times are seconds into `voiceover.mp3` (add 1:40.47 for the full video). Cut on these times; they come from the voiceover itself. 
-**Caption key** = the word or phrase to put in yellow. Captions follow `captions.srt`.
+**Caption key** = the ONLY words to put in yellow: numbers and punchlines. Everything else stays white. Captions follow `captions.srt`, which is split at natural pauses.
 
 Characters as in part 1: Goku (spiky hair, orange/blue gi), YOU (teal shirt marked YOU), the BOSS (glasses, moustache). Other people: simple generic background characters.
 
@@ -73,31 +73,31 @@ Characters as in part 1: Goku (spiky hair, orange/blue gi), YOU (teal shirt mark
 | 64 | 2:53.90–2:56.90 | Shop | Rent and grocery price tags shoot up with red arrows. | ridiculous |
 | 65 | 2:56.90–2:59.00 | Close-up Goku | Goku holding one egg; tag reads $$$. | price of eggs |
 | 66 | 2:59.00–3:05.10 | Living room | YOU cancels a streaming subscription on a TV; a millionaire badge doesn't appear: a tiny sad confetti puff. | millionaire |
-| 67 | 3:05.10–3:09.10 | Whiteboard | EARN MORE underlined twice. | not earning enough |
-| 68 | 3:09.10–3:14.60 | Whiteboard | A $ note wearing a little hard hat and name badge: JOB: SAVINGS. | giving that money a job |
-| 69 | 3:14.60–3:16.50 | Whiteboard, checklist 1 | EMERGENCY FUND, a first-aid box full of cash. | emergency fund |
-| 70 | 3:16.50–3:18.80 | Checklist 2 | PAY DOWN DEBT: a red bar shrinking. | expensive debt |
-| 71 | 3:18.80–3:20.80 | Checklist 3 | LONG-TERM INVESTING: a slow-rising line. | long-term investing |
-| 72 | 3:20.80–3:23.50 | Checklist 4 | SKILLS: Goku-style training montage icon, dumbbell. | increase how much you earn |
-| 73 | 3:23.50–3:25.40 | Boss's office (from part 1) | The boss hands YOU the envelope again. | next time you get a raise |
-| 74 | 3:25.40–3:27.10 | Same | YOU keeps half the cash, slides it into a SAVINGS jar. | keeping some of it |
-| 75 | 3:27.10–3:29.70 | Whiteboard | +$1,000 / MONTH (callback to part 1). | extra thousand dollars |
+| 67 | 3:05.10–3:09.10 | Whiteboard | EARN MORE underlined twice. | — |
+| 68 | 3:09.10–3:14.60 | Whiteboard | A $ note wearing a little hard hat and name badge: JOB: SAVINGS. | — |
+| 69 | 3:14.60–3:16.50 | Whiteboard, checklist 1 | EMERGENCY FUND, a first-aid box full of cash. | — |
+| 70 | 3:16.50–3:18.80 | Checklist 2 | PAY DOWN DEBT: a red bar shrinking. | — |
+| 71 | 3:18.80–3:20.80 | Checklist 3 | LONG-TERM INVESTING: a slow-rising line. | — |
+| 72 | 3:20.80–3:23.50 | Checklist 4 | SKILLS: Goku-style training montage icon, dumbbell. | — |
+| 73 | 3:23.50–3:25.40 | Boss's office (from part 1) | The boss hands YOU the envelope again. | — |
+| 74 | 3:25.40–3:27.10 | Same | YOU keeps half the cash, slides it into a SAVINGS jar. | — |
+| 75 | 3:27.10–3:29.70 | Whiteboard | +$1,000 / MONTH (callback to part 1). | — |
 | 76 | 3:29.70–3:33.90 | Whiteboard | $500 × 12 = $6,000 A YEAR, in green. | six thousand dollars |
 | 77 | 3:33.90–3:37.80 | Whiteboard | $6,000 × 5 = $30,000, a jar overflowing; small text: BEFORE INVESTMENT RETURNS. | Thirty thousand |
 | 78 | 3:37.80–3:42.00 | Yellow burst | Goku and YOU with $500 of fun: pizza, cinema tickets. Confetti. | five hundred extra dollars |
-| 79 | 3:42.00–3:42.80 | Close-up Goku, smug | Goku: 'See?' smug face. | See? |
-| 80 | 3:42.80–3:45.00 | Plain bg | A tall green guy with antennae sits drinking a glass of water, very serious. | Piccolo |
+| 79 | 3:42.00–3:42.80 | Close-up Goku, smug | Goku: 'See?' smug face. | — |
+| 80 | 3:42.80–3:45.00 | Plain bg | A tall green guy with antennae sits drinking a glass of water, very serious. | — |
 | 81 | 3:45.00–3:47.80 | Same | Goku laughs with tears; the green guy glares. | survives on water |
-| 82 | 3:47.80–3:50.30 | Hill at sunset | Goku and YOU sit looking at the horizon. | takes time |
-| 83 | 3:50.30–3:57.30 | Running track | YOU trips over hurdles while others run ahead; YOU gets up. | progressing faster |
-| 84 | 3:57.30–3:58.30 | Close-up Goku | Goku sincere, hand on chest. | Trust me. |
-| 85 | 3:58.30–4:02.30 | Battlefield flashback, sepia | Goku knocked over by a huge shadowy villain silhouette, dust puff. | stronger than me |
-| 86 | 4:02.30–4:05.80 | Sunrise | Goku and YOU stand up; a small bar labelled TODAY is a bit taller than YESTERDAY. | a little better |
-| 87 | 4:05.80–4:06.40 | Close-up Goku | Goku turns his head off-screen, confused. | Huh? |
-| 88 | 4:06.40–4:09.20 | Same | Goku frowns at off-screen voice; sweat drop. | bank account |
-| 89 | 4:09.20–4:11.50 | Same | Goku waves hands at the off-screen person, nervous laugh. | we're recording |
-| 90 | 4:11.50–4:14.00 | Same | Goku shakes his head fast, panicking. | not relevant |
-| 91 | 4:14.00–4:16.90 | Same, red flashing edge | Goku lunges at the camera, hand covering the lens. | don't put that on the screen! |
+| 82 | 3:47.80–3:50.30 | Hill at sunset | Goku and YOU sit looking at the horizon. | — |
+| 83 | 3:50.30–3:57.30 | Running track | YOU trips over hurdles while others run ahead; YOU gets up. | — |
+| 84 | 3:57.30–3:58.30 | Close-up Goku | Goku sincere, hand on chest. | — |
+| 85 | 3:58.30–4:02.30 | Battlefield flashback, sepia | Goku knocked over by a huge shadowy villain silhouette, dust puff. | — |
+| 86 | 4:02.30–4:05.80 | Sunrise | Goku and YOU stand up; a small bar labelled TODAY is a bit taller than YESTERDAY. | — |
+| 87 | 4:05.80–4:06.40 | Close-up Goku | Goku turns his head off-screen, confused. | — |
+| 88 | 4:06.40–4:09.20 | Same | Goku frowns at off-screen voice; sweat drop. | — |
+| 89 | 4:09.20–4:11.50 | Same | Goku waves hands at the off-screen person, nervous laugh. | — |
+| 90 | 4:11.50–4:14.00 | Same | Goku shakes his head fast, panicking. | — |
+| 91 | 4:14.00–4:16.90 | Same, red flashing edge | Goku lunges at the camera, hand covering the lens. | — |
 | 92 | 4:16.90–4:18.70 | Full-screen banking app | BALANCE: $3.75. Last transaction: SANDWICH, PAYMENT 4 of 4. | — |
 | 93 | 4:18.70–4:21.30 | Close-up Goku, embarrassed | Goku blushing, rubbing the back of his head. | really good sandwich |
 | 94 | 4:21.30–4:23.50 | Goku turned away, speed lines | Goku shouts off-screen with an angry vein. Hard cut to black at the last word. | CUT THAT PART OUT! |
@@ -106,4 +106,3 @@ Characters as in part 1: Goku (spiky hair, orange/blue gi), YOU (teal shirt mark
 - Keep the gap at 139.4–141.9 s (the long pause before 'Bulma's saying...') on the laptop: the silence is the joke.
 - Last shot: cut to black exactly on the last word, 263.27 s. Don't add an end card.
 - No sound effects or music: Claude adds them after the render.
-- Two words are bleeped in the final mix (see ../bleeps.json). Captions already show them as f***ing and sh*t: keep that spelling on screen.
