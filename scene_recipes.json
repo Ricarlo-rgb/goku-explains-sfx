@@ -1,0 +1,210 @@
+{
+  "_about": "Layered sound recipes for recurring Goku Explains moments. Copy a recipe's cue into a video's cues.json and set \"t\" to the frame time. Each list item is one layer; the tool picks a different recording for each layer every video, so the moment sounds familiar but never identical.",
+  "goku_points_at_viewer": {
+    "t": 0,
+    "gain_db": -6,
+    "layers": [
+      {
+        "category": "footsteps_clothing",
+        "tags": [
+          "snap"
+        ],
+        "max_dur": 1.0
+      },
+      {
+        "category": "footsteps_clothing",
+        "tags": [
+          "leather"
+        ]
+      },
+      {
+        "category": "cartoon_movements",
+        "max_dur": 0.7
+      }
+    ]
+  },
+  "krillin_gravestone": [
+    {
+      "t": 0.0,
+      "query": {
+        "category": "ambience",
+        "tags": [
+          "wind"
+        ]
+      },
+      "gain_db": -16,
+      "vary": 0
+    },
+    {
+      "t": 1.2,
+      "query": {
+        "tags": [
+          "crow"
+        ]
+      },
+      "gain_db": -10,
+      "pan": 0.6
+    },
+    {
+      "_note": "then leave 1-2 seconds with ONLY the wind: the silence is the joke"
+    }
+  ],
+  "calendar_flip": {
+    "t": 0,
+    "gain_db": -6,
+    "layers": [
+      {
+        "tags": [
+          "paper",
+          "rip"
+        ]
+      },
+      {
+        "tags": [
+          "page"
+        ],
+        "max_dur": 0.8
+      }
+    ]
+  },
+  "salary_increase": {
+    "t": 0,
+    "gain_db": -6,
+    "layers": [
+      {
+        "category": "money_transactions",
+        "tags": [
+          "register"
+        ]
+      },
+      {
+        "category": "money_transactions",
+        "tags": [
+          "counter"
+        ]
+      }
+    ]
+  },
+  "bmw_reveal": [
+    {
+      "t": 0.0,
+      "query": {
+        "tags": [
+          "rev"
+        ]
+      },
+      "gain_db": -5,
+      "vary": 0.5
+    },
+    {
+      "t": 0.9,
+      "query": {
+        "tags": [
+          "tire"
+        ]
+      },
+      "gain_db": -10
+    },
+    {
+      "t": 1.6,
+      "query": {
+        "tags": [
+          "car",
+          "door"
+        ]
+      },
+      "gain_db": -12,
+      "_note": "swap for a suspension-settle sound when the library has one"
+    }
+  ],
+  "goku_loses_temper": {
+    "_note": "Reserve with: python sfxlib.py sign goku_rage <impact_id> <rumble_id> <crack_id> - then it never appears anywhere else.",
+    "t": 0,
+    "signature": "goku_rage",
+    "gain_db": -3
+  },
+  "training_montage": [
+    {
+      "t": 0.0,
+      "query": {
+        "tags": [
+          "weights"
+        ]
+      },
+      "gain_db": -8
+    },
+    {
+      "t": 0.4,
+      "query": {
+        "tags": [
+          "grunt"
+        ]
+      },
+      "gain_db": -9
+    },
+    {
+      "t": 0.9,
+      "query": {
+        "category": "anime_impacts_powerups",
+        "tags": [
+          "charge"
+        ]
+      },
+      "gain_db": -7
+    }
+  ],
+  "fourth_wall_break": {
+    "_note": "Pick ONE per break and rotate; music should cut dead on the same frame (stop: hard). Record your own mic-handling sound for this - it'd make a great signature.",
+    "options": [
+      {
+        "t": 0,
+        "query": {
+          "tags": [
+            "creak"
+          ]
+        },
+        "gain_db": -8
+      },
+      {
+        "t": 0,
+        "query": {
+          "tags": [
+            "mic"
+          ]
+        },
+        "gain_db": -10
+      },
+      {
+        "t": 0,
+        "query": {
+          "tags": [
+            "throat"
+          ]
+        },
+        "gain_db": -8
+      },
+      {
+        "t": 0,
+        "query": {
+          "tags": [
+            "room",
+            "tone"
+          ]
+        },
+        "gain_db": -18
+      }
+    ]
+  },
+  "music_joke_stop": {
+    "_note": "Music bed that cuts dead when Goku says something outrageous.",
+    "t": 0,
+    "music": {
+      "tags": [
+        "jazz"
+      ]
+    },
+    "until": 12.4,
+    "stop": "hard",
+    "gain_db": -18
+  }
+}
